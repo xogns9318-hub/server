@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+C:\Users\태훈\MyFirstProject\04_Server\jdbc_practice\src\com\jdbc\.metadata\.plugins\org.eclipse.jdt.core
